@@ -1,0 +1,6 @@
+{
+  "name": "EthrA Adventure: As Cinzas do Último Mundo",
+  "description": "RPG de ação 3D pixel art sombrio estilo soulslike ambientado nas ruínas de Eryndor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
